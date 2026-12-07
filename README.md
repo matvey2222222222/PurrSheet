@@ -5,6 +5,8 @@
 **Уютная таблица для котов и людей.**
 Формулы, шаблоны, круговые диаграммы, проверка обновлений, экспорт в Excel и CSV — и всё это в одном `.exe`.
 
+>Входит в пакет **MeowSoftware Office**
+
 [![Latest release](https://img.shields.io/github/v/release/matvey2222222222/PurrSheet?color=A78BFA&label=release&style=for-the-badge)](https://github.com/matvey2222222222/PurrSheet/releases)
 [![Downloads](https://img.shields.io/github/downloads/matvey2222222222/PurrSheet/total?color=A78BFA&label=downloads&style=for-the-badge)](https://github.com/matvey2222222222/PurrSheet/releases)
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=matvey2222222222%2FPurrSheet&label=views&countColor=%23A78BFA&style=for-the-badge)](https://github.com/matvey2222222222/PurrSheet)
